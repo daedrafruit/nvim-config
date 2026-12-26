@@ -4,7 +4,7 @@ vim.pack.add {
     version = 'harpoon2'
   },
   "https://github.com/nvim-lua/plenary.nvim",
-  "https://github.com/telescope.nvim"
+  "https://github.com/nvim-telescope/telescope.nvim"
 }
 local harpoon = require('harpoon')
 local conf = require("telescope.config").values

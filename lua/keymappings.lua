@@ -3,7 +3,7 @@ vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
 -- update all plugins
-vim.keymap.set("n", "<leader>pu", function() vim.pack.update() end, { desc = "update plugins" })
+vim.keymap.set("n", "<leader>U", function() vim.pack.update() end, { desc = "update plugins" })
 
 -- change cwd
 vim.keymap.set('n', '<leader>cd', ':cd %:p:h<CR>:pwd<CR>', { noremap = true, silent = true, desc = 'cd to current file dir' })
@@ -69,7 +69,7 @@ vim.keymap.set('n', '<leader>rn', vim.lsp.buf.rename, { noremap=true, silent=tru
 vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, { noremap=true, silent=true, desc = 'lsp show diagnostics' })
 vim.keymap.set('n', '<leader>E', vim.lsp.buf.code_action, { noremap=true, silent=true, desc = 'lsp code action' })
 
-vim.keymap.set("n", "gr", function()
+vim.keymap.set("n", "grr", function()
   require("telescope.builtin").lsp_references({
     show_line = false,
     include_declaration = false,

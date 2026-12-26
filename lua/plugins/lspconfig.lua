@@ -6,10 +6,6 @@ vim.lsp.config('lua_ls', {
   },
 })
 
-vim.lsp.config('ts_ls', {
-  filetypes = { "javascriptreact" },
-})
-
 --java is handled by jdtls/ftplugin
 vim.lsp.enable({
   'lua_ls',

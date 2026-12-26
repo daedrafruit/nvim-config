@@ -29,10 +29,12 @@ local ensure_installed = {
   "js-debug-adapter", -- react js debugger
 }
 
-for _, tool in ipairs(ensure_installed) do
-  local package = mason_registry.get_package(tool)
-  if not package:is_installed() then
-    package:install()
+mason_registry.refresh(function()
+  for _, tool in ipairs(ensure_installed) do
+    local package = mason_registry.get_package(tool)
+    if not package:is_installed() then
+      package:install()
+    end
   end
-end
+end)
 

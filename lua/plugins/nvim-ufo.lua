@@ -53,11 +53,6 @@ local handler = function(virtText, lnum, endLnum, width, truncate)
     return newVirtText
 end
 
-local capabilities = vim.lsp.protocol.make_client_capabilities()
-capabilities.textDocument.foldingRange = {
-  foldfunc = "builtin",
-  setopt = true,
-}
 --local language_servers = require("lspconfig").util.available_servers() -- or list servers manually like {'gopls', 'clangd'}
 
 require('ufo').setup({
