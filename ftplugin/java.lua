@@ -1,13 +1,14 @@
 local mason = vim.fn.stdpath("data") .. "/mason"
 local root_dir = vim.fs.root(0, { "gradlew", ".git", "mvnw" }) or vim.fn.getcwd()
 local project_name = vim.fn.fnamemodify(root_dir, ":p:h:t")
-local workspace_dir = vim.fn.stdpath("data") .. "/jdtls-workspaces/" .. project_name
+local workspace_dir = vim.fn.stdpath("data") .. "/jdtls-workspaces/" .. project_name .. "-" .. vim.fn.sha256(root_dir):sub(1, 8)
 
 local jdtls_base = vim.fn.stdpath("data") .. "/mason/packages/jdtls"
 local launcher = vim.fn.glob(jdtls_base .. "/plugins/org.eclipse.equinox.launcher_*.jar")
 
 local config = {
   name = "jdtls",
+  capabilities = require("cmp_nvim_lsp").default_capabilities(),
 
   cmd = {
     "/usr/lib/jvm/java-21-openjdk/bin/java",
