@@ -1,3 +1,5 @@
+*AI Assisted
+
 On initial setup just quit and reopen a couple times, also run :Mason then restart.  
   
 Neovim config that fully supports C++ (lsp/autocomplete/debugging) and partially supports C and Python.
@@ -23,5 +25,3 @@ mkdir ~/.local/share/nvim/mason/packages/debugpy/venv/ -p
 python -m venv ~/.local/share/nvim/mason/packages/debugpy/venv  
 ~/.local/share/nvim/mason/packages/debugpy/venv/bin/pip install debugpy  
 ```
-
-*AI Assisted
