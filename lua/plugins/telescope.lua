@@ -5,7 +5,7 @@ vim.pack.add {
 
 require('telescope').setup {
   defaults = {
-    file_ignore_patterns = { "%.git/", "%.cache/", "%.o" },
+    file_ignore_patterns = { "%.git/", "%.cache/", "%.o$" },
     borderchars = { "─", "│", "─", "│", "┌", "┐", "┘", "└" },
     mappings = {
       i = {

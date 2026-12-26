@@ -13,6 +13,9 @@ local parsers = {
   "typescript",
   "tsx",
   "java",
+  "html",
+  "css",
+  "json",
 }
 
 require("nvim-treesitter").install(parsers)
