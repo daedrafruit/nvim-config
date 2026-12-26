@@ -24,3 +24,4 @@ python -m venv ~/.local/share/nvim/mason/packages/debugpy/venv
 ~/.local/share/nvim/mason/packages/debugpy/venv/bin/pip install debugpy  
 ```
 
+*AI Assisted
