@@ -12,6 +12,7 @@ vim.lsp.enable({
   'pyright',
   'clangd',
   'html',
+  'cssls',
   'gdscript',
   'ts_ls'
 })

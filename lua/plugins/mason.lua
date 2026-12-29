@@ -25,6 +25,7 @@ local ensure_installed = {
   "jdtls", --java lsp
 
   "html-lsp", --html lsp
+  "css-lsp", --css lsp
   "typescript-language-server", --react js etc
   "js-debug-adapter", -- react js debugger
 }
